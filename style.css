@@ -19,7 +19,7 @@ body {
 @media (max-width: 768px) {
     body {
         background-image: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), 
-        url('https://images.unsplash.com/photo-1516589174184-c6852661bbf3?q=80&w=1974');
+        url('./images/background.png');
     }
 }
 
