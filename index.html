@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Per te ❤️</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="ui-layer" class="glass-panel">
+        Punti: <span id="score">0</span>
+    </div>
+    
+    <div id="progress-container" class="glass-panel">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div id="basket">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 45 C25 15, 75 15, 75 45" fill="none" stroke="#8B5A2B" stroke-width="8" stroke-linecap="round"/>
+            
+            <path d="M15 45 L85 45 L75 90 C75 95, 25 95, 25 90 Z" fill="#DEB887" stroke="#8B5A2B" stroke-width="4" stroke-linejoin="round"/>
+            
+            <path d="M20 60 L80 60 M23 75 L77 75" stroke="#8B5A2B" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+            <path d="M35 45 L38 90 M50 45 L50 92 M65 45 L62 90" stroke="#8B5A2B" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+            
+            <path d="M50 55 C46 51, 41 55, 50 65 C59 55, 54 51, 50 55 Z" fill="#ff0844"/>
+        </svg>
+    </div>
+
+    <div id="surprise-modal">
+        <h1>Hai vinto il mio cuore! 💖</h1>
+        <p id="message-text"></p>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
